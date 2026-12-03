@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-nsidc-sea-ice",
+  "version": "0.1.0",
+  "description": "NSIDC Sea Ice Index (Arctic and Antarctic sea ice extent and area).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-nsidc-sea-ice": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "nsidc-sea-ice"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-nsidc-sea-ice.git"
+  },
+  "mcpName": "io.github.pipeworx-io/nsidc-sea-ice",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "nsidc-sea-ice",
+    "gatewaySlug": "nsidc-sea-ice",
+    "sourceHash": "v1-abfd28d4cb36dcf75d26235237bd991d774c4e18469c7ff22a6a6c9e67093a80",
+    "sourceCommit": "8a0e74c6815ad57af3e87aef2e1aa29b69ad7f0d"
+  }
+}

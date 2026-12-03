@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/nsidc-sea-ice",
+  "title": "Nsidc Sea Ice",
+  "description": "NSIDC Sea Ice Index (Arctic and Antarctic sea ice extent and area).",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/nsidc-sea-ice",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-nsidc-sea-ice",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/nsidc-sea-ice/mcp"
+    }
+  ]
+}
